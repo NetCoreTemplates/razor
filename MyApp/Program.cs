@@ -5,6 +5,8 @@ using ServiceStack;
 using MyApp.Data;
 using MyApp.ServiceInterface;
 
+MyApp.AppHost.RegisterKey();
+
 var builder = WebApplication.CreateBuilder(args);
 
 var services = builder.Services;
