@@ -54,6 +54,7 @@ services.Configure<IdentityOptions>(options =>
 
 services.ConfigureApplicationCookie(options =>
 {
+    options.DisableRedirectsForApis(); // Return 401 and 403 for APIs
     // Cookie settings
     options.Cookie.HttpOnly = true;
     options.ExpireTimeSpan = TimeSpan.FromDays(150);

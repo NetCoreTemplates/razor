@@ -37,8 +37,8 @@ Pages that inherit `ServiceStack.Mvc.RazorPage`, the default in `_ViewImports.cs
 }
 ```
 
-- The gateway calls the API in-process as the current user, and runs its validation. Prefer it to using `Db` in a page
-- **The gateway doesn't check the API's auth attributes**, like `[ValidateHasRole]`. Add `[Authorize]` with the same roles to the page or its `PageModel`, otherwise anyone who can open it can use the API
+- The gateway makes an internal call as the current user, which runs the API's validation but not its auth attributes. Prefer it to using `Db` in a page
+- Check access where the request is received, by adding `[Authorize]` with the roles it needs to the page or its `PageModel`
 - `ApiAsync()` doesn't throw. Check `api.Succeeded` or `api.Error`
 - Query APIs return `Response.Results`. `Response.Total` is 0 unless you set `Include = "total"`
 

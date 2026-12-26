@@ -11,10 +11,12 @@
   <ItemGroup>
     <ProjectReference Include="..\MyApp.ServiceInterface\MyApp.ServiceInterface.csproj" />
     <ProjectReference Include="..\MyApp.ServiceModel\MyApp.ServiceModel.csproj" />
+    <ProjectReference Include="..\MyApp\MyApp.csproj" />
 
     <PackageReference Include="NUnit" Version="4.*" />
     <PackageReference Include="NUnit3TestAdapter" Version="5.*" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.*" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.*" />
     <PackageReference Include="ServiceStack" Version="10.*" />
     <PackageReference Include="ServiceStack.Kestrel" Version="10.*" />
   </ItemGroup>
